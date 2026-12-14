@@ -1,0 +1,6 @@
+[
+  {"gameId":"g1","playerId":"batter-a","ab":4,"h":3,"double":1,"triple":0,"hr":1,"bb":0,"hbp":0,"sf":0},
+  {"gameId":"g1","playerId":"batter-b","ab":4,"h":1,"double":0,"triple":0,"hr":0,"bb":0,"hbp":0,"sf":0},
+  {"gameId":"g2","playerId":"batter-a","ab":3,"h":1,"double":0,"triple":0,"hr":0,"bb":1,"hbp":0,"sf":0},
+  {"gameId":"g2","playerId":"batter-b","ab":3,"h":2,"double":0,"triple":0,"hr":1,"bb":0,"hbp":0,"sf":1}
+]

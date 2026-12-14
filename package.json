@@ -1,0 +1,25 @@
+{
+  "name": "baseball-boxscore-stats",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dependency-free baseball batting totals from box scores.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./src/index.js",
+  "bin": {
+    "baseball-boxscore-stats": "./bin/boxscore.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "example": "node bin/boxscore.js examples/boxscores.json 4"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md"
+  ],
+  "license": "MIT"
+}
